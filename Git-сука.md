@@ -25,7 +25,6 @@
 
 Вывод:
 
-    user@debian11-server:~/belhard-git/belhard-devops$ git status 
     On branch master
     Your branch is up to date with 'origin/master'.
 
