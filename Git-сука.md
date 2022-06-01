@@ -34,3 +34,23 @@
 
     git checkout bh-devops-02-22
 
+Вывод:
+
+    Branch 'bh-devops-02-22' set up to track remote branch 'bh-devops-02-22' from 'origin'.
+    Switched to a new branch 'bh-devops-02-22'
+
+Добавляем удаленный репозиторий:
+
+    git remote add upstream https://github.com/sergkharkin/belhard-devops
+
+Извлекаем из удаленного репозитория:
+
+    git fetch upstream
+    
+Вывод:
+
+    From https://github.com/sergkharkin/belhard-devops
+     * [new branch]          bh-devops-01-22 -> upstream/bh-devops-01-22
+     * [new branch]          bh-devops-02-22 -> upstream/bh-devops-02-22
+     * [new branch]          master          -> upstream/master
+
