@@ -1,4 +1,5 @@
 Создал директорию для работы с git:
+
     user@debian11-server:~$ mkdir belhard-git}
 
     cd belhard-git/
@@ -32,3 +33,4 @@
 Переход на рабочую ветку:
 
     git checkout bh-devops-02-22
+
