@@ -55,7 +55,7 @@
      * [new branch]          master          -> upstream/master
 
     git status
-
+` `
         On branch bh-devops-02-22
         Your branch is up to date with 'origin/bh-devops-02-22'.
 
