@@ -1,5 +1,4 @@
 Создал директорию для работы с git:
-
     user@debian11-server:~$ mkdir belhard-git}
 
     cd belhard-git/
