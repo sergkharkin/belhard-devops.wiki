@@ -1,10 +1,10 @@
 Создал директорию для работы с git:
 
-`user@debian11-server:~$ mkdir belhard-git}`
+    `user@debian11-server:~$ mkdir belhard-git}`
 
-`cd belhard-git/`
+    `cd belhard-git/`
 
-`git clone https://github.com/sergkharkin/belhard-devops`
+    `git clone https://github.com/sergkharkin/belhard-devops`
 
 Вывод:
 
