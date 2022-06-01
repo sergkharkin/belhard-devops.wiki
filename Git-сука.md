@@ -25,11 +25,11 @@ Resolving deltas: 100% (7256/7256), done.`
 
 Вывод:
 
-    `user@debian11-server:~/belhard-git/belhard-devops$ git status 
+    user@debian11-server:~/belhard-git/belhard-devops$ git status 
     On branch master
     Your branch is up to date with 'origin/master'.
 
-    nothing to commit, working tree clean`
+    nothing to commit, working tree clean
 
 Переход на рабочую ветку:
 
