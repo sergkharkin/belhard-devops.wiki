@@ -54,3 +54,9 @@
      * [new branch]          bh-devops-02-22 -> upstream/bh-devops-02-22
      * [new branch]          master          -> upstream/master
 
+    git status
+        On branch bh-devops-02-22
+        Your branch is up to date with 'origin/bh-devops-02-22'.
+
+        nothing to commit, working tree clean
+
