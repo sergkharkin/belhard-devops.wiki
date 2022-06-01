@@ -1,4 +1,4 @@
 
-`user@debian11-server:~$ mkdir belhard-git}'
+`user@debian11-server:~$ mkdir belhard-git}`
 
 
