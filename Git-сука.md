@@ -1,10 +1,12 @@
 Создал директорию для работы с git:
+
 `user@debian11-server:~$ mkdir belhard-git}`
 
 `cd belhard-git/`
 
 `git clone https://github.com/sergkharkin/belhard-devops`
 
+Вывод:
 `Cloning into 'belhard-devops'...
 remote: Enumerating objects: 83337, done.
 remote: Counting objects: 100% (6/6), done.
