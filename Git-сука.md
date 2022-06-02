@@ -41,7 +41,7 @@
 
 **Добавляем удаленный репозиторий:**
 
-    git remote add upstream https://github.com/sergkharkin/belhard-devops
+    git remote add mainrepo https://github.com/valerypiotuh/belhard-devops
 
 **Извлекаем из удаленного репозитория:**
 
@@ -65,7 +65,7 @@
 
         nothing to commit, working tree clean
 
-**Переключаемся на ветку master:????????????**
+**Переключаемся на ветку master:**
 
     git checkout master
 
@@ -74,9 +74,9 @@
         Switched to branch 'master'
         Your branch is up to date with 'origin/master'.
 
-****
+**Если удаленная мастер-ветка ушла по коммитам вперед, то ребэйзом мы заберем актуальные изменения себе в локальный мастер**
 
-    git rebase upstream/master
+    git rebase mainrepo/master
 
 **Вывод:**
 
@@ -105,7 +105,7 @@
      create mode 100755 Sergey_Kharkin/05.GIT/readme.txt
 
 
-git push сказал "хуй тебе"
+git push сказал "хрен тебе"
 Типа, давай через токен
 Сгенерил пару ключей:
 
