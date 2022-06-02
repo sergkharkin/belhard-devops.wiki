@@ -103,3 +103,13 @@
      create mode 100755 Sergey_Kharkin/05.GIT/avrdude-setup.sh
      create mode 100755 Sergey_Kharkin/05.GIT/avrdude.sh
      create mode 100755 Sergey_Kharkin/05.GIT/readme.txt
+
+
+git push сказал "хуй тебе"
+Типа, давай через токен
+Сгенерил пару ключей:
+
+    ssh-keygen -t ed25519 -C "sergkharkin@gmail.com"
+
+Загрузил в аккаунт на GitHub
+Не пойму
