@@ -1,4 +1,4 @@
-Создал директорию для работы с git:
+**Создал директорию для работы с git на виртуалке с Debian:**
 
     user@debian11-server:~$ mkdir belhard-git}
 
@@ -6,7 +6,7 @@
 
     git clone https://github.com/sergkharkin/belhard-devops
 
-Вывод:
+**Вывод:**
 
     Cloning into 'belhard-devops'...
     remote: Enumerating objects: 83337, done.
@@ -16,38 +16,38 @@
     Receiving objects: 100% (83337/83337), 237.28 MiB | 7.00 MiB/s, done.
     Resolving deltas: 100% (7256/7256), done.`
 
-Переход на ветку bh-devops-02-22:
+**Переход на ветку bh-devops-02-22:**
 
     git checkout bh-devops-02-22
 
     cd belhard-devops
     git status
 
-Вывод:
+**Вывод:**
 
     On branch master
     Your branch is up to date with 'origin/master'.
 
     nothing to commit, working tree clean
 
-Переход на рабочую ветку:
+**Переход на рабочую ветку:**
 
     git checkout bh-devops-02-22
 
-Вывод:
+**Вывод:**
 
     Branch 'bh-devops-02-22' set up to track remote branch 'bh-devops-02-22' from 'origin'.
     Switched to a new branch 'bh-devops-02-22'
 
-Добавляем удаленный репозиторий:
+**Добавляем удаленный репозиторий:**
 
     git remote add upstream https://github.com/sergkharkin/belhard-devops
 
-Извлекаем из удаленного репозитория:
+**Извлекаем из удаленного репозитория:**
 
     git fetch upstream
     
-Вывод:
+**Вывод:**
 
     From https://github.com/sergkharkin/belhard-devops
      * [new branch]          bh-devops-01-22 -> upstream/bh-devops-01-22
@@ -62,3 +62,8 @@
 
         nothing to commit, working tree clean
 
+    git checkout master
+
+**Вывод:**
+        Switched to branch 'master'
+        Your branch is up to date with 'origin/master'.
