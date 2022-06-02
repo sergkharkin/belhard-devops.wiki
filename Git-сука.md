@@ -58,12 +58,14 @@
 
     git status
 
-****
+**Вывод:**
 
         On branch bh-devops-02-22
         Your branch is up to date with 'origin/bh-devops-02-22'.
 
         nothing to commit, working tree clean
+
+**Переключаемся на ветку master:????????????**
 
     git checkout master
 
