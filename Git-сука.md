@@ -95,4 +95,11 @@
     	new file:   avrdude.sh
     	new file:   readme.txt
 
-`
+**Закомитил**
+
+    git commit -m "Добавил три основных файла для прошивки"
+    [master ec9a46f2b] Добавил три основных файла для прошивки
+     3 files changed, 111 insertions(+)
+     create mode 100755 Sergey_Kharkin/05.GIT/avrdude-setup.sh
+     create mode 100755 Sergey_Kharkin/05.GIT/avrdude.sh
+     create mode 100755 Sergey_Kharkin/05.GIT/readme.txt
