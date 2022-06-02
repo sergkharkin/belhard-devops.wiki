@@ -65,5 +65,13 @@
     git checkout master
 
 **Вывод:**
+
         Switched to branch 'master'
         Your branch is up to date with 'origin/master'.
+
+    git rebase upstream/master
+
+**Вывод:**
+
+    Current branch master is up to date.
+
