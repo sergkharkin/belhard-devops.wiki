@@ -84,14 +84,15 @@
 
 Добавил три файла (скрипты avrdude): `git add --all`
 
-Посмотрел что получилось: `git status 
-On branch master
-Your branch is up to date with 'origin/master'.
+Посмотрел что получилось: `git status`
+ 
+    On branch master
+    Your branch is up to date with 'origin/master'.
 
-Changes to be committed:
-  (use "git restore --staged <file>..." to unstage)
-	new file:   avrdude-setup.sh
-	new file:   avrdude.sh
-	new file:   readme.txt
+    Changes to be committed:
+      (use "git restore --staged <file>..." to unstage)
+    	new file:   avrdude-setup.sh
+    	new file:   avrdude.sh
+    	new file:   readme.txt
 
 `
