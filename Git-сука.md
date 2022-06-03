@@ -97,12 +97,13 @@
 
 **Закомитил**
 
-    git commit -m "Добавил три основных файла для прошивки"
-    [master ec9a46f2b] Добавил три основных файла для прошивки
+    git commit -m "Добавил три первых файла для прошивки"
+    [bh-devops-02-22 956108dcc] Добавил три первых файла для прошивки
      3 files changed, 111 insertions(+)
      create mode 100755 Sergey_Kharkin/05.GIT/avrdude-setup.sh
      create mode 100755 Sergey_Kharkin/05.GIT/avrdude.sh
      create mode 100755 Sergey_Kharkin/05.GIT/readme.txt
+
 
 
 git push сказал "хрен тебе"
@@ -111,5 +112,19 @@ git push сказал "хрен тебе"
 
     ssh-keygen -t ed25519 -C "sergkharkin@gmail.com"
 
-Загрузил в аккаунт на GitHub
-Не пойму
+Загрузил в аккаунт на GitHub и настроил работу через SSH
+
+**Запушил:**
+
+    git push
+    Warning: Permanently added the ECDSA host key for IP address '140.82.121.4' to the list of known hosts.
+    Enter passphrase for key '/home/user/.ssh/id_ed25519': 
+    Enumerating objects: 8, done.
+    Counting objects: 100% (8/8), done.
+    Compressing objects: 100% (6/6), done.
+    Writing objects: 100% (7/7), 1.75 KiB | 298.00 KiB/s, done.
+    Total 7 (delta 0), reused 0 (delta 0), pack-reused 0
+    To github.com:sergkharkin/belhard-devops.git
+        3e142fcba..956108dcc  bh-devops-02-22 -> bh-devops-02-22
+
+
