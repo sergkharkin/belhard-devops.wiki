@@ -70,6 +70,42 @@ Date:   Tue Jun 7 12:36:50 2022 +0300
     Добавил скрипты для прошивки FLASH
 `
 
+Интересует только последний коммит
+
+    git cherry-pick aa2cd7142af7a25ea13623c1c2c801ab7b3d5e61
+    git cherry-pick --continue
+    git commit --allow-empty
+
+Вывод:
+
+    [master 8cc812b] Добавил readme
+    Date: Tue Jun 7 12:46:24 2022 +0300
+
+    git checkout staging
+    git cherry-pick aa2cd7142af7a25ea13623c1c2c801ab7b3d5e61
+    [staging 492479f] Добавил readme
+     Date: Tue Jun 7 12:46:24 2022 +0300
+     1 file changed, 39 insertions(+)
+     create mode 100755 readme.txt
+
+    git checkout test
+
+    `git cherry-pick aa2cd7142af7a25ea13623c1c2c801ab7b3d5e61
+On branch test
+You are currently cherry-picking commit aa2cd71.
+  (all conflicts fixed: run "git cherry-pick --continue")
+  (use "git cherry-pick --skip" to skip this patch)
+  (use "git cherry-pick --abort" to cancel the cherry-pick operation)
+
+nothing to commit, working tree clean
+The previous cherry-pick is now empty, possibly due to conflict resolution.
+If you wish to commit it anyway, use:
+
+    git commit --allow-empty`
+
+    Otherwise, please use 'git cherry-pick --skip'
+
+
 **Домашнее задание 1**
 
 путь к локальному репозиторию: ~/belhard-git/belhard-devops/
