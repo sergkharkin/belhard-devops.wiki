@@ -1,8 +1,43 @@
 **Домашнее задание 2**
 
-Создал локальный репозиторий на виртуалке debian
+Создал папку под локальный репозиторий на виртуалке debian
 
     ~/belhard-git/belhard-local-repo$
+
+Поехали
+
+    git init
+    git add --all
+    git commit -m "Добавил скрипты для прошивки FLASH"
+    git add --all
+    git commit -m "Добавил скрипты для прошивки EEPROM"
+    git branch staging
+    git checkout staging
+    git add avrdude-fuse-program.sh avrdude-fuse-verify.sh 
+    git commit -m "Добавил скрипты для прошивки FUSE-битов"
+    git add avrdude-lock-program.sh
+    git commit -m "Добавил скрипты для защиты FLASH от чтения"
+    git branch test
+    git checkout test
+    git add readme.txt
+    git commit -m "Добавил readme"
+    
+    git checkout master
+    git merge test
+
+Вывод:
+
+    Updating 5dffdca..aa2cd71
+    Fast-forward
+     avrdude-fuse-program.sh |  8 ++++++++
+     avrdude-fuse-verify.sh  |  7 +++++++
+     avrdude-lock-program.sh | 22 ++++++++++++++++++++++
+     readme.txt              | 39 +++++++++++++++++++++++++++++++++++++++
+     4 files changed, 76 insertions(+)
+     create mode 100755 avrdude-fuse-program.sh
+     create mode 100755 avrdude-fuse-verify.sh
+     create mode 100755 avrdude-lock-program.sh
+     create mode 100755 readme.txt
 
 
 **Домашнее задание 1**
