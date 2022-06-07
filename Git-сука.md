@@ -51,34 +51,24 @@
 `commit aa2cd7142af7a25ea13623c1c2c801ab7b3d5e61 (HEAD -> master, test)
 Author: sergkharkin@gmail.com <sergkharin@gmail.com>
 Date:   Tue Jun 7 12:46:24 2022 +0300
-
     Добавил readme
-
 commit cf5eeb881222463e9ed52047231cdd6a97089d4f (staging)
 Author: sergkharkin@gmail.com <sergkharin@gmail.com>
 Date:   Tue Jun 7 12:40:59 2022 +0300
-
     Добавил скрипты для защиты FLASH от чтения
-
 commit 9a5c98c7621d60112ce6af07d32dd128905a9c49
 Author: sergkharkin@gmail.com <sergkharin@gmail.com>
 Date:   Tue Jun 7 12:40:03 2022 +0300
-
     Добавил скрипты для прошивки FUSE-битов
-
 commit 5dffdca6ccfc51b8af518ab235dc7b7546112936
 Author: sergkharkin@gmail.com <sergkharin@gmail.com>
 Date:   Tue Jun 7 12:37:47 2022 +0300
-
     Добавил скрипты для прошивки EEPROM
-
 commit 29fef19e06e2a3fc87b4936a9418264d3325484a
 Author: sergkharkin@gmail.com <sergkharin@gmail.com>
 Date:   Tue Jun 7 12:36:50 2022 +0300
-
     Добавил скрипты для прошивки FLASH
 `
-
 
 **Домашнее задание 1**
 
