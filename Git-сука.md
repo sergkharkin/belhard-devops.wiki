@@ -90,17 +90,16 @@ Date:   Tue Jun 7 12:36:50 2022 +0300
 
     git checkout test
 
-    `git cherry-pick aa2cd7142af7a25ea13623c1c2c801ab7b3d5e61
-On branch test
-You are currently cherry-picking commit aa2cd71.
-  (all conflicts fixed: run "git cherry-pick --continue")
-  (use "git cherry-pick --skip" to skip this patch)
-  (use "git cherry-pick --abort" to cancel the cherry-pick operation)
-nothing to commit, working tree clean
-The previous cherry-pick is now empty, possibly due to conflict resolution.
-If you wish to commit it anyway, use:
-    git commit --allow-empty`
-
+    git cherry-pick aa2cd7142af7a25ea13623c1c2c801ab7b3d5e61
+    On branch test
+    You are currently cherry-picking commit aa2cd71.
+      (all conflicts fixed: run "git cherry-pick --continue")
+      (use "git cherry-pick --skip" to skip this patch)
+      (use "git cherry-pick --abort" to cancel the cherry-pick operation)
+        nothing to commit, working tree clean
+    The previous cherry-pick is now empty, possibly due to conflict resolution.
+    If you wish to commit it anyway, use:
+        git commit --allow-empty
     Otherwise, please use 'git cherry-pick --skip'
 
     git commit --allow-empty
