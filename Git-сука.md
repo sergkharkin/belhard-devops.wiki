@@ -1,3 +1,14 @@
+**Домашнее задание 2**
+
+Создал локальный репозиторий на виртуалке debian
+
+    ~/belhard-git/belhard-local-repo$
+
+
+**Домашнее задание 1**
+
+путь к локальному репозиторию: ~/belhard-git/belhard-devops/
+
 **Создал директорию для работы с git на виртуалке с Debian:**
 
     user@debian11-server:~$ mkdir belhard-git}
